@@ -1,0 +1,15 @@
+﻿
+@{
+    ViewData["Title"] = "Thông tin thành viên";
+    // Chuyển đổi kiểu
+    var pvdaMember = @ViewBag.pvdaMember as PvdaDay05Model.Models.PvdaMember;
+}
+
+<h1>@ViewData["Title"]</h1>
+
+<p>Member Id: @ViewBag.pvdaMember.MemberId </p>
+<p>FullName: @pvdaMember.FullName</p>
+<p>UserName: @pvdaMember.UserName</p>
+<p>Password: @pvdaMember.Password</p>
+<p>Email: @pvdaMember.Email</p>
+<hr/>
